@@ -13,7 +13,7 @@ ReactJS ·  1+ year
 
 | | |
 |---|---|
-| **Education** | Electric Power University (EPU) · Software Technology · GPA 3.14 (2021–2026) |
+| **Education** | Electric Power University (EPU) · Software Technology · (2021–2026) |
 | **Certification** | TOEIC 615 (Dec 2024) |
 
 <p align="center"><img src="https://github.com/ltthuong/ltthuong/blob/main/snake/github-snake.svg"/></p>
