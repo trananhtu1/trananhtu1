@@ -1,12 +1,10 @@
-# Tran Anh Tu · Frontend Developer
-
-ReactJS ·  1+ year 
+# Tran Anh Tu · Software Developer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/trananhtu1) [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:trananhtu6403@gmail.com)
 
 ---
 
-### 💼 Frontend Developer @ VIETED <sub>(Dec 2024 – Present)</sub>
+### 💼 Web Developer @ VIETED <sub>(Dec 2024 – Present)</sub>
 
 > **Learning Management System (LMS)**
 ---
