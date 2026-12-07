@@ -28,6 +28,10 @@ const tranAnhTu = {
 };
 ```
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=trananhtu1&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak"/>
+</p>
+
 ## 🛠️ Tech Stack
 
 <p align="center">
@@ -45,32 +49,6 @@ const tranAnhTu = {
   </a>
 </p>
 
-## 🚀 Featured Projects
-
-<table align="center">
-  <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/trananhtu1/ewallet-web">💳 ewallet-web</a></h3>
-      <p>Giao diện ví điện tử — tự làm mới token single-flight, phân trang cursor, 92 test.</p>
-      <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-      <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white"/>
-      <img src="https://img.shields.io/badge/RTK_Query-593D88?style=flat-square&logo=redux&logoColor=white"/>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/trananhtu1/ewallet-api">🏦 ewallet-api</a></h3>
-      <p>REST API ví điện tử — backend cho ewallet-web.</p>
-      <img src="https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white"/>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/trananhtu1/GreenLMS">🌱 GreenLMS</a></h3>
-      <p>Đồ án tốt nghiệp ngành Kỹ thuật phần mềm tại EPU — hệ thống quản lý học tập.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-    </td>
-  </tr>
-</table>
-
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -80,9 +58,7 @@ const tranAnhTu = {
   <img src="https://raw.githubusercontent.com/trananhtu1/trananhtu1/main/profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Stats"/>
   <img src="https://raw.githubusercontent.com/trananhtu1/trananhtu1/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most commit language"/>
 </p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=trananhtu1&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak"/>
-</p>
+
 
 ## 🐍 Contribution Snake
 
