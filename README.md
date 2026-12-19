@@ -45,7 +45,7 @@ const tranAnhTu = {
   <img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js"/>
   <br/>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,postman,vscode&perline=10" alt="Tools"/>
+    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&perline=10" alt="Tools"/>
   </a>
 </p>
 
